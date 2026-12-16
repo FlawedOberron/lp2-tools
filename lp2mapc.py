@@ -24,11 +24,11 @@ The package is the base stock map (project base.stock, 0 = Desecration) with eve
                            path-keyed cache never mixes it up with the stock map or another package
 Every file comes from the user's own game install and the project's assets.
 """
-import argparse, hashlib, json, math, os, re, shutil, struct, subprocess, sys, tempfile, zipfile, zlib
+import argparse, hashlib, json, math, os, re, shutil, struct, subprocess, sys, tempfile, time, zipfile, zlib
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import arcx, lp2bake, lp2clean, lp2col, lp2pieces, lp2project, lp2scenebox, lp2stage, lp2weather, mapslot, sbc  # noqa: E402
+import arcx, lp2bake, lp2clean, lp2col, lp2effects, lp2pieces, lp2sfx, lp2project, lp2scenebox, lp2stage, lp2weather, mapslot, sbc  # noqa: E402
 import lp2radar, lp2sound  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -716,7 +716,46 @@ def off_mesh_warning(folder, p, tris, log=print):
                 f"points have no playable navmesh under them (players spawn there: roof, outside, mid-air)")
 
 
-def strip_base(A, stock, env, W, log=print, radar=None):
+def add_effects(game, A, effects, W, log=print):
+    """the effect emitters' effect lists (and what they name) from their stock maps into the package's main arc"""
+    if not effects:
+        return
+    d = W("effects")
+    os.makedirs(d, exist_ok=True)
+    files = {}
+    for i, ((n, cls), b) in enumerate(sorted(lp2effects.resources(game, [e["effect"] for e in effects]).items())):
+        q = os.path.join(d, f"{i}.{cls}")
+        open(q, "wb").write(b)
+        files[f"{n}.{cls}"] = q
+    tool("arcput.py", "--add", A["main"], A["main"] + ".new", *(f"{k}={v}" for k, v in files.items()))
+    os.replace(A["main"] + ".new", A["main"])
+    kinds = len({e["effect"] for e in effects})
+    log(f"  effects: {len(effects)} emitter(s) of {kinds} effect(s), {len(files)} resources "
+        f"({sum(os.path.getsize(v) for v in files.values()) / 1024:.0f} KB)")
+
+
+def add_sounds(game, A, p, W, log=print):
+    """the sound emitters' requests (and the package / random files they name) from their stock archives into the
+    package's main arc; returns map.json "sound_emitters" (lp2sfx.py; played by the xlive mod, sounds.cpp)"""
+    ems = lp2sfx.emitters(p, log)
+    if not ems:
+        return []
+    d = W("sounds")
+    os.makedirs(d, exist_ok=True)
+    files = {}
+    for i, ((n, cls), b) in enumerate(sorted(lp2sfx.resources(game, sorted({e["request"] for e in ems})).items())):
+        q = os.path.join(d, f"{i}.{cls}")
+        open(q, "wb").write(b)
+        files[f"{n}.{cls}"] = q
+    tool("arcput.py", "--add", A["main"], A["main"] + ".new", *(f"{k}={v}" for k, v in files.items()))
+    os.replace(A["main"] + ".new", A["main"])
+    kinds = len({e["request"] for e in ems})
+    log(f"  sounds: {len(ems)} emitter(s) from {kinds} sound file(s), {len(files)} resources "
+        f"({sum(os.path.getsize(v) for v in files.values()) / 1024:.0f} KB)")
+    return ems
+
+
+def strip_base(A, stock, env, W, log=print, radar=None, effects=None, game=None):
     """the base map's own visible resources out of the package (lp2clean.py): scenery list entries (water planes,
     falling ash, underwater effect unless the project has water), placed field effects, trigger zones, the water
     scheduler, the radar map images. radar (lp2radar.build): the project's radar in their place, its floor zones
@@ -751,6 +790,8 @@ def strip_base(A, stock, env, W, log=print, radar=None):
             notes.append(f"{n} radar zones" if radar else f"{n} trigger zones")
     for nm, b in m.get("rFieldSet", []):
         data, n = lp2clean.fieldset(b)
+        if effects:   # the project's effect emitters in the base map's place (lp2effects.py)
+            data = lp2effects.fieldset(game, effects)
         out(base(nm) + ".rFieldSet", data)
         notes.append(f"{n} placed effects")
     import lp2light
@@ -938,8 +979,11 @@ def compile_project(game, folder, out_zip, work=None, log=print, library=None):
             radar["height"] = (float(y.min()) - 5000.0, float(y.max()) + 5000.0)
         else:
             log("radar: no navmesh, the radar stays blank (build one in the Navmesh window)")
-        strip_base(A, stock, env, W, log, radar)
+        effects = [e for e in (p.get("effects") or []) if e.get("effect")]
+        strip_base(A, stock, env, W, log, radar, effects, game)
         add_weather(game, A, env, W, log)
+        add_effects(game, A, effects, W, log)
+        sound_emitters = add_sounds(game, A, p, W, log)
         if nav:
             add_navmesh(A, tag, nav, folder, W, log)
         tmpl = {}
@@ -1017,6 +1061,14 @@ def compile_project(game, folder, out_zip, work=None, log=print, library=None):
         kill = p.get("environment", {}).get("kill_floor")
         kills = [(volume_corners(v), volume_local(v)[1][1]) for v in all_parts(p) if volume_kill(v)]
         barriers = barrier_groups(p)
+        built = {}
+        def piece_groups(key):   # the collision with the level edits, each triangle's owner in "own" (cached here)
+            if key not in built:
+                g = lp2col.read_sbc1(open(P(p["collision"][key]), "rb").read())
+                g, counts = lp2pieces.apply_collision(g, *pieces, geo)
+                extra = lp2pieces.foreign_collision(library, geo, key, folder)
+                built[key] = (g + extra, counts, sum(len(x["tris"]) for x in extra))
+            return built[key]
         for key, n in (("lp1_move", "atarionline00"), ("lp1_bullet", "tamaonline00")):
             out = W(n + ".rCollision")
             # cached by everything it's made from (the LP1 collision, the template, the stage's LP1 models and the
@@ -1033,12 +1085,17 @@ def compile_project(game, folder, out_zip, work=None, log=print, library=None):
             if pieces or ((kill is not None or kills) and key == "lp1_bullet") or (barriers and key == "lp1_move"):
                 groups = lp2col.read_sbc1(open(P(p["collision"][key]), "rb").read())
                 if pieces:
-                    groups, (mv, dr, cp) = lp2pieces.apply_collision(groups, *pieces, geo)
-                    extra = lp2pieces.foreign_collision(library, geo, key, folder)
-                    groups += extra
-                    if extra:
-                        log(f"  {n}: {sum(len(g['tris']) for g in extra)} triangles from other maps' pieces")
+                    groups, (mv, dr, cp), nextra = piece_groups(key)
+                    groups = [dict(g) for g in groups]
+                    if nextra:
+                        log(f"  {n}: {nextra} triangles from other maps' pieces")
                     log(f"  {n}: {mv} triangles moved, {dr} dropped, {cp} copied with the geometry")
+                    if lp2pieces.owner_materials(geo) or geo.get("paint"):   # ground materials (lp2col.MATERIALS)
+                        other = "lp1_bullet" if key == "lp1_move" else "lp1_move"
+                        okind = "bullet" if other == "lp1_bullet" else "move"
+                        mirror = piece_groups(other)[0] if (geo.get("paint") or {}).get(okind) else None
+                        groups, nm = lp2pieces.apply_materials(groups, geo, "move" if key == "lp1_move" else "bullet", mirror)
+                        log(f"  {n}: {nm} triangles with a ground material")
                 if kill is not None and key == "lp1_bullet":
                     # the game's kill floor: a 0x200 surface quad in the bullet collision (lp2col.kill_quad)
                     groups.append(lp2col.kill_quad(groups, float(kill)))
@@ -1141,8 +1198,12 @@ def compile_project(game, folder, out_zip, work=None, log=print, library=None):
         preload = sorted(set(preload) | set(script_preload(game, p)))
         log(f"  preload: {len(preload)} VS / weapon archives")
         manifest = dict(name=info["name"], base=0, number=0, size=info["size"], preload=preload)
+        if info.get("uid"):   # the map's identity across exports (the editor keeps it; Recent Items matches on it)
+            manifest.update(uid=str(info["uid"]), version=int(info.get("version", 0)), packed=int(time.time()))
         manifest.update(gravity_manifest(p))
         manifest.update(script_manifest(p, log))
+        if sound_emitters:
+            manifest["sound_emitters"] = sound_emitters
         nz_file = os.path.join(folder, ".preview", "navzones.json")
         if os.path.isfile(nz_file):   # the bots' zones and links (lp2navmap): bots.cpp routes over them
             nz = json.load(open(nz_file))

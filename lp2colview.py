@@ -8,7 +8,8 @@ lp2pieces.apply_collision, and other maps' copied pieces), for the editor's View
 
 OUT.bin: u32 triangle count, then per triangle 3 x (x, y, z) f32 in cm, then per triangle u32 surface, then per
 triangle i32 owner: the stage atom it belongs to, -1000000 - k for collision-only wall k (no visible geometry near:
-invisible boundaries), or -2 - k for the geometry's copy k (the editor selects what it belongs to).
+invisible boundaries), or -2 - k for the geometry's copy k (the editor selects what it belongs to), then per triangle
+i32 ground material (0 none, lp2col.MATERIALS; from the geometry's materials / paint, lp2pieces.materials).
 move = what players walk on (lp1_move, atari); bullet = what shots hit (lp1_bullet, tama).
 Needs the stage preview (.preview/stage, lp2preview.py) when the geometry is edited.
 """
@@ -58,6 +59,12 @@ def main():
     a = ap.parse_args()
     folder = os.path.abspath(a.project)
     groups, note = project_collision(folder, a.kind, a.library, a.geometry)
+    p = json.load(open(os.path.join(folder, "project.json")))
+    gpath = a.geometry or (os.path.join(folder, p["geometry"]["file"]) if p.get("geometry") else None)
+    geo = lp2pieces.load_geometry(gpath) if gpath else {}
+    okind = "bullet" if a.kind == "move" else "move"
+    other = project_collision(folder, okind, a.library, a.geometry)[0] if (geo.get("paint") or {}).get(okind) else None
+    mats = [m for row in lp2pieces.materials(groups, geo, a.kind, other) for m in row]
     pos, surf, owner = [], [], []
     for g in groups:
         V = g["verts"]
@@ -72,6 +79,7 @@ def main():
         f.write(struct.pack(f"<{len(pos)}f", *pos))
         f.write(struct.pack(f"<{len(surf)}I", *surf))
         f.write(struct.pack(f"<{len(owner)}i", *owner))
+        f.write(struct.pack(f"<{len(mats)}i", *mats))
     print(f"{a.kind} collision: {len(surf)} triangles ({note}), {walls} collision-only walls")
 
 

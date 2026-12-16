@@ -131,3 +131,16 @@ Show text: the queue list on the HUD. No tags required (just 2+ markers named ar
   save passes <game>/GameModes. Both game copies have Survival / Survival FFA packaged.
 - Later: the manifest's content (custom pickups, weapons, vehicles: see jeep-plan.md; nativePC files unpacked like
   map packages), a lobby picker listing GameModes.
+
+## 2026-11-21 (night): custom modes in the game's menus + export (built, DLL installed, NOT tested in game)
+- Create Match > Game Mode list: after the stock types a "Custom Modes" header and one row per GameModes\*.zip (manifest
+  name, Teams / Free for All; "*" = picked). Picking one: the base's stock rules (Team Elimination - Kills / Elimination -
+  Kills) unless the current type already plays that way, then ModePick writes mode.txt's first line (setting lines
+  kept). The top row shows "<name> (Custom)". A stock type picked from the list clears it; the Rules row keeps it.
+- Lobby Change Match Settings: "Custom Mode" row (None + modes matching the match's teams), applied on close.
+- Sync: rules text gains ";gm=<name>" (Own() = ModePicked()); SyncThread -> ModeSetLobby(host's). ModeLoad: the host /
+  offline reads mode.txt; a lobby member (g_follow) loads the host's mode by name (no overrides), or none + a warning
+  when it isn't installed (the host still sends holds / texts). Before, members ran their own mode.txt.
+- Editor Game Mode window: Save sets uid (new / Save as) and bumps version, installs into GameModes; File > Export
+  package (.zip via lp2mode.py --export) and Install a mode package (copies a .zip into GameModes). --mode-export-test.
+- Not yet: members downloading a mode they lack (like maps), the Invalid Map requirement check in the lobby.

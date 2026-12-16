@@ -164,6 +164,40 @@ def kill_top(corners, y):
 
 PLAIN = 0x3FFFFF00   # a triangle flag: the template's plain surface (write_lp2)
 
+# Ground materials: surface record byte +0x0c (2026-11-21, DX9 FUN_0081d730 walks a collision's 32-byte surface
+# records and reads it, 0 = none, below 0x44; the names are sPlanet2Sound's "Material Se" fields at +0x41a00 + id).
+# Stock maps put them in the bullet collision (tama: footstep / impact sounds and effects); the walk one has 0xff.
+# Bits above the byte are other properties (0x200 = kill; 0x100, 0x1000, 0x2000 seen, unknown). 0x18-0x43 are the
+# T-ENG sound variants (T_ENG0..4 x CONCRETE / METAL / LAVA / ...), not for surfaces.
+MATERIALS = {1: "DEEP_SNOW", 2: "CONCRETE", 3: "METAL", 4: "NET_SAND", 5: "GLASS", 6: "SNOW", 7: "ICE", 8: "WATER",
+             9: "WOOD", 10: "SOIL", 11: "SAND_MIX_ROCK", 12: "BRICK", 13: "LAVA", 14: "HAVOK_FENCE", 15: "WATER_INSIDE",
+             16: "NET_GRASS", 17: "NET_MUD", 18: "MOKUZOU", 19: "TAINAI", 20: "TOTAN", 21: "BINIIRU", 22: "JUNGLE",
+             23: "GAREKI"}
+
+
+# LP1 has no materials, only flag bits (names from LP1's exe table at 0x816530: 0x100 SNOW, 0x200 GRAND, 0x400 SHELL,
+# 0x800 ANCHOR, 0x1000 / 0x80000 VSSTOP, 0x2000 HMSTOP, 0x4000 EMSTOP, 0x8000 PLSTOP, 0x10000 CAMNUKE, 0x20000 KANAAMI,
+# 0x40000 CAMATA, 0x10000000 NONE; LP2 keeps the bits as 0x4000xxxx). The material Capcom gave each when porting LP1
+# maps to LP2, matched face by face (2026-11-21): LP1 s820 -> online10 Pirate Fortress, LP1 s850 -> online15 Frozen
+# Wasteland (99% of faces matched): GRAND -> DEEP_SNOW in both; SNOW -> DEEP_SNOW (s850 all 18k, s820 13%) or ICE
+# (s820 87%); ANCHOR -> mostly METAL; CAMATA -> none; plain faces by texture (concrete / metal / ice: the template's
+# plain record keeps concrete). Applied to a flag without a material of its own (write_lp2).
+LP1_MATERIAL = ((0x200, 1), (0x100, 1), (0x800, 3))   # (LP1 / LP2 flag bit, material), first match wins
+
+
+def lp1_material(f):
+    """the ground material Capcom's LP1 ports give a surface with LP1 / LP2 flag bits f (0: the template's)"""
+    if not isinstance(f, int) or f == 0x3FFFFF00 or not f & 0xC0000000:
+        return 0
+    return next((m for bit, m in LP1_MATERIAL if f & bit), 0)
+
+
+def with_material(f, mat):
+    """a triangle flag carrying a ground material (1-23, MATERIALS) on top of flag f (write_lp2)"""
+    if isinstance(f, tuple):
+        f = f[1]
+    return ("mat", f, int(mat)) if mat else f
+
 
 def box(corners, y0, y1):
     """a closed box (12 triangles, normals out, plain surface) over 4 x / z corners from y0 to y1 (cm): a barrier"""
@@ -193,7 +227,13 @@ def write_lp2(groups, template):
     surf_flags, surf_index = [], {}
 
     def surface(f):
-        lp2 = KILL if f == KILL else plain if f == 0x3FFFFF00 else (f & 0x3FFFFFFF) | 0x40000000
+        if isinstance(f, tuple):   # ("mat", flag, material): the flag's surface with that material
+            base = KILL if f[1] == KILL else plain if f[1] == 0x3FFFFF00 else (f[1] & 0x3FFFFFFF) | 0x40000000
+            lp2 = ("mat", base, f[2])
+        else:
+            lp2 = KILL if f == KILL else plain if f == 0x3FFFFF00 else (f & 0x3FFFFFFF) | 0x40000000
+            if lp1_material(f):   # LP1's snow / ground / anchor bits: the material Capcom's ports gave them
+                lp2 = ("mat", lp2, lp1_material(f))
         if lp2 not in surf_index:
             surf_index[lp2] = len(surf_flags)
             surf_flags.append(lp2)
@@ -229,7 +269,21 @@ def write_lp2(groups, template):
     out = bytearray(struct.pack("<4sIHHII12x", b"SBC\xff", LP2_VERSION, len(groups), len(surf_flags), nt, nv))
     out += struct.pack("<4f4f", *allb[:3], 0.0, *allb[3:], 0.0)
     out += b"".join(head) + tris + verts
+    def record(f):   # a surface's 32 bytes from the template
+        if f == KILL:   # the template's kill record, else the plain one with word 3 = 0x200
+            rec = next((t for t in tsurf if struct.unpack_from("<I", t, 12)[0] == 0x200), None)
+            if rec is None:
+                rec = bytearray(tsurf[tflags.index(plain)])
+                struct.pack_into("<I", rec, 12, 0x200)
+            return bytearray(rec)
+        return bytearray(struct.pack("<I", f) + tsurf[tflags.index(f) if f in tflags else 0][4:])
     for f in surf_flags:
+        if isinstance(f, tuple):   # the material in byte +0x0c, the property bits above it kept (0xff = none)
+            rec = record(f[1])
+            w3 = struct.unpack_from("<I", rec, 12)[0]
+            struct.pack_into("<I", rec, 12, (w3 & ~0xFF if w3 != 0xFF else 0) | f[2])
+            out += bytes(rec)
+            continue
         if f == KILL:   # the template's kill record, else the plain one with word 3 = 0x200
             rec = next((t for t in tsurf if struct.unpack_from("<I", t, 12)[0] == 0x200), None)
             if rec is None:
@@ -249,7 +303,7 @@ def main():
     out, surf = write_lp2(groups, open(sys.argv[2], "rb").read())
     open(sys.argv[3], "wb").write(out)
     print(f"{sys.argv[3]}: {len(groups)} groups, {sum(len(g['tris']) for g in groups)} triangles, "
-          f"surfaces {', '.join(s if s == KILL else f'{s:#010x}' for s in surf)}, {len(out)} bytes")
+          f"surfaces {', '.join(s if s == KILL else str(s) if isinstance(s, tuple) else f'{s:#010x}' for s in surf)}, {len(out)} bytes")
 
 
 if __name__ == "__main__":

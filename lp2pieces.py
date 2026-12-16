@@ -187,7 +187,114 @@ def transform_verts(v, M):
 
 def edited(geo):
     return bool(geo and (geo.get("xf") or geo.get("hidden") or geo.get("copies") or geo.get("walls_hidden")
-                         or mesh_collision(geo)[0] or mesh_collision(geo)[1]))
+                         or mesh_collision(geo)[0] or mesh_collision(geo)[1] or owner_materials(geo) or geo.get("paint")))
+
+
+# --- Ground materials on collision (lp2col.MATERIALS; the editor's Collision material and Paint material) ---
+# A tree node's "material": id sets its whole piece (its atoms and copies; a nearer node's wins); geometry.json
+# "materials": {owner: id} sets others by owner (the collision view's: stage atom, -2 - k copy k, WALL - k wall k:
+# the collision-only walls aren't in the tree); "paint": {"move" | "bullet": {owner: {n: id}}} sets single triangles, n = the triangle's index
+# among its owner's triangles in group order (apply_collision's output, then foreign_collision's: the order
+# lp2colview shows them in; barrier / kill groups have no owner and don't count). Id 0 clears. Paint on one collision
+# also reaches the other's triangles of the same owner that lie on a painted triangle (they're triangulated apart).
+
+def owner_materials(geo):
+    """{owner: material} from the tree's "material" and geometry.json "materials" (0 = none, left out)"""
+    out = {int(o): int(m) for o, m in ((geo or {}).get("materials") or {}).items()}
+
+    def walk(t, m):
+        m = int(t.get("material", m) or 0) if "material" in t else m
+        for c in t.get("children", []):
+            walk(c, m)
+        if m:
+            for a in t.get("atoms", []):
+                out[int(a)] = m
+            for k in t.get("copies", []):
+                out[-2 - int(k)] = m
+    for t in (geo or {}).get("tree") or []:
+        walk(t, 0)
+    return {o: m for o, m in out.items() if m}
+
+
+def _owner_index(groups):
+    """per group, per triangle: (owner, n) or None"""
+    seen, out = {}, []
+    for g in groups:
+        own = g.get("own")
+        row = []
+        for k in range(len(g["tris"])):
+            o = int(own[k]) if own is not None and k < len(own) else -1
+            if o == -1:
+                row.append(None)
+                continue
+            n = seen.get(o, 0)
+            seen[o] = n + 1
+            row.append((o, n))
+        out.append(row)
+    return out
+
+
+def painted(groups, geo, kind):
+    """kind's painted triangles: {owner: [(corners 3x3 cm, material)]}"""
+    paint = {int(o): d for o, d in ((geo.get("paint") or {}).get(kind) or {}).items()}
+    out = {}
+    if not paint:
+        return out
+    for g, row in zip(groups, _owner_index(groups)):
+        for ((a, b, c), _f), on in zip(g["tris"], row):
+            if on and on[0] in paint and str(on[1]) in paint[on[0]]:
+                out.setdefault(on[0], []).append((np.array([g["verts"][a], g["verts"][b], g["verts"][c]], np.float64),
+                                                  int(paint[on[0]][str(on[1])])))
+    return out
+
+
+def _on_triangle(p, tri, off=60.0):
+    """p (cm) within off of triangle tri's plane and inside it seen along its normal"""
+    a, b, c = tri
+    n = np.cross(b - a, c - a)
+    ln = np.linalg.norm(n)
+    if ln < 1e-6 or abs(np.dot(p - a, n / ln)) > off:
+        return False
+    for u, v in ((a, b), (b, c), (c, a)):
+        if np.dot(np.cross(v - u, p - u), n) < -1e-6 * ln:
+            return False
+    return True
+
+
+def materials(groups, geo, kind, other=None):
+    """per group, per triangle: the ground material (0 none) from geo's materials / paint for collision kind
+    ("move" / "bullet"); other = the other kind's groups (apply_collision output), whose paint is copied across"""
+    import lp2col
+    whole = owner_materials(geo)
+    mine = {int(o): d for o, d in ((geo.get("paint") or {}).get(kind) or {}).items()}
+    theirs = painted(other, geo, "bullet" if kind == "move" else "move") if other else {}
+    out = []
+    for g, row in zip(groups, _owner_index(groups)):
+        mats = []
+        for ((a, b, c), _f), on in zip(g["tris"], row):
+            m = lp2col.lp1_material(_f)   # LP1 snow / ground / anchor bits (what the export gives them unless set)
+            if on:
+                o, n = on
+                m = whole.get(o, m)
+                if o in theirs:
+                    p = np.mean([g["verts"][a], g["verts"][b], g["verts"][c]], axis=0)
+                    m = next((pm for tri, pm in theirs[o] if _on_triangle(p, tri)), m)
+                if o in mine and str(n) in mine[o]:
+                    m = int(mine[o][str(n)])
+            mats.append(m)
+        out.append(mats)
+    return out
+
+
+def apply_materials(groups, geo, kind, other=None):
+    """groups with each triangle's material put on its flag (lp2col.with_material); the count of triangles given one"""
+    import lp2col
+    count = 0
+    for g, mats in zip(groups, materials(groups, geo, kind, other)):
+        if any(mats):
+            g["tris"] = [(t, lp2col.with_material(f, m)) if m else (t, f) for (t, f), m in zip(g["tris"], mats)]
+            count += sum(1 for m in mats if m)
+    return groups, count
 
 
 WALL = -1000000   # owner of collision-only wall k: WALL - k

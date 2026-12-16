@@ -12,6 +12,8 @@ layout variant V (second digit). Unused bytes are uninitialised memory: only the
           near-identical spots (one of each pair; LP1's VS amount?) -> "lp1_pair", +0x18 u8 1, u8 category (2 vs, 4 wp, 6 om), u16 model id
           (vs/wp: high byte; om: both bytes), +0x20 f32x3 position, +0x34 f32 yaw
 Files with identical contents are merged (their mode/variant ids listed together).
+PC (nativePC/ZZPack2/sNNN.arc): the same layout little-endian, magic 'OSF\0' and u32 0x20060626 (2026-11-21:
+points and objects check out on s900 / s905); the model id's two bytes keep the same order, so they read the same.
 """
 import json, re, struct, sys, zlib
 import arcx
@@ -21,24 +23,28 @@ OBJ_KIND = {1: "vs", 3: "object", 4: "weapon"}
 
 
 def parse(b):
-    if b[:4] != b"\0FSO":
+    if b[:4] == b"\0FSO":
+        e = ">"   # Colonies 360
+    elif b[:4] == b"OSF\0":
+        e = "<"   # PC
+    else:
         raise ValueError("not an LP1 FSO layout")
-    n = struct.unpack_from(">H", b, 8)[0]
+    n = struct.unpack_from(e + "H", b, 8)[0]
     pts = []
     for k in range(n):
         o = 0x30 + k * 0xA0
-        kind = struct.unpack_from(">I", b, o + 4)[0]
-        pts.append(dict(kind=kind, role=POINT_KIND.get(kind, f"k{kind}"), pos=struct.unpack_from(">3f", b, o + 0x20),
-                        yaw=struct.unpack_from(">f", b, o + 0x34)[0]))
+        kind = struct.unpack_from(e + "I", b, o + 4)[0]
+        pts.append(dict(kind=kind, role=POINT_KIND.get(kind, f"k{kind}"), pos=struct.unpack_from(e + "3f", b, o + 0x20),
+                        yaw=struct.unpack_from(e + "f", b, o + 0x34)[0]))
     objs, o = [], 0x30 + n * 0xA0
     while o + 0xB0 <= len(b):
-        kind = struct.unpack_from(">I", b, o)[0]
+        kind = struct.unpack_from(e + "I", b, o)[0]
         if kind in OBJ_KIND and b[o + 0x18] == 1:
             cat, mid = b[o + 0x19], struct.unpack_from(">H", b, o + 0x1A)[0]
             model = {2: f"vs{mid >> 8:02x}", 4: f"wp{mid >> 8:02x}", 6: f"om{mid:04x}"}.get(cat, f"c{cat}_{mid:04x}")
-            q = dict(kind=kind, role=OBJ_KIND[kind], model=model, pos=struct.unpack_from(">3f", b, o + 0x20),
-                     yaw=struct.unpack_from(">f", b, o + 0x34)[0])
-            pair = struct.unpack_from(">I", b, o + 4)[0]
+            q = dict(kind=kind, role=OBJ_KIND[kind], model=model, pos=struct.unpack_from(e + "3f", b, o + 0x20),
+                     yaw=struct.unpack_from(e + "f", b, o + 0x34)[0])
+            pair = struct.unpack_from(e + "I", b, o + 4)[0]
             if kind == 1 and pair in (0, 1):
                 q["lp1_pair"] = pair
             objs.append(q)

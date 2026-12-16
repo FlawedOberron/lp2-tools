@@ -986,3 +986,71 @@ share. First test modes: King of the Hill, Infection. Order: score / round end +
   origin (y 5), so some matches spawned there.
 - lp2layout.layout_for: a set still untouched (default_points(), no objects, no modes) falls back to an edited one
   (00 first). lp2project new maps: one set with ids 00 01 02 03 (the editor shows it under every layout button).
+
+## 2026-11-21: Export mesh + effect emitters (built, headless-tested, NOT tested in game)
+- Export mesh (meshexport.gd, main bar menu): selected / all pieces + terrains -> glTF (.glb or .gltf), one file
+  (named nodes at their level place) or one .glb each (at their pivot). Clean surfaces (no bake channels), shader
+  materials -> StandardMaterial3D (texture, cutout = alpha scissor, double-sided), materials named after textures;
+  terrain: base layer texture, UVs from x/z / tile. Battlegrounds: 112 meshes, 51 textures, 113 MB, 18 s.
+- Effect emitters (effects.gd; project "effects" [{effect "MAP:path", pos cm, yaw, tilt [x,z], vanish, loop}]):
+  lp2effects.py writes them into the area's rFieldSet (cFieldSet: mpEffect rEffectList, mPosition vec4 cm, mAngle
+  vec4 rad, mGroupFlag 0, mLoopFrame, mVanishType, mWindUpdateInterval; template = map 00's field set) instead of
+  lp2clean emptying it; add_effects copies each list + what it names from its stock map (efc_tex textures are
+  resident in aPowerOn.arc). effects_catalog.json: 234 efl_SCR lists from the 14 online maps (25 placed by stock
+  field sets; s211_om8341 left out: names effect\rangestrip\...). Test compile OK (field set + lists in the arc).
+  Unknowns: what mVanishType does; whether ScrList-only effects (lens flares, rain sheets, zblur) behave as placed.
+- Sound emitters: NOT built. Stock "Sound\seg\SE\<area>_se" (rSoundSeGenerator, same 0x2c0 records as reverb) are
+  ZONES (shape 3, 4 corners + height): entering plays the map's BG ambient sequence (rSoundSequenceSe in
+  sound\se\BG\BG_<area>) + BGM stream; "WALL" generator (29 records, check 2) unknown; scheduler Sound tracks empty
+  on 00. True point sounds with a chosen sound need more RE (or an xlive mod that plays a sound request at a point).
+
+## 2026-11-21: collision ground materials DECODED + painting BUILT (tools tested on a Crimson River import; editor parses, NOT run, NOT in game)
+- Surface record (32 B) word 3: low byte = ground material id, 0 none / 0xff none (stock walk collision), < 0x44. DX9
+  FUN_0081d730 walks a collision's records (+0x6a count, +0xa8 array, 0x20 each), reads +0x0c and flags sound bank
+  sPlanet2Sound +0x41a00 + id ("Material Se" fields): 1 DEEP_SNOW 2 CONCRETE 3 METAL 4 NET_SAND 5 GLASS 6 SNOW 7 ICE
+  8 WATER 9 WOOD 10 SOIL 11 SAND_MIX_ROCK 12 BRICK 13 LAVA 14 HAVOK_FENCE 15 WATER_INSIDE 16 NET_GRASS 17 NET_MUD
+  18 MOKUZOU 19 TAINAI 20 TOTAN 21 BINIIRU 22 JUNGLE 23 GAREKI; 0x18-0x43 T_ENG0-4 sound variants. Stock: materials in
+  tama only (Pirate Fortress: 1 / 6 / 7; Back to the Island 22 / 15 / 10). Bits above: 0x200 kill, 0x100 / 0x1000 /
+  0x2000 unknown. No native sinking found (mIsLava = uCtrlCamera, mIsLavaEfc = uAk15): LAVA = sounds / effects only.
+- lp2col.MATERIALS + with_material: a triangle flag ("mat", flag, id) -> the template record with byte +0x0c = id.
+- lp2pieces.owner_materials (tree node "material", nearest wins; geometry "materials" {owner} for walls), painted /
+  materials / apply_materials (geometry "paint" {move|bullet: {owner: {n: id}}}, n = index among the owner's
+  triangles in apply_collision + foreign_collision order; paint on one kind copied to the other's triangles of the same
+  owner lying on a painted one, 60 cm off-plane). lp2mapc applies both kinds (builds the other for the copy);
+  lp2colview writes a 4th per-triangle array (material).
+- Editor (lp2-editor): inspector "Ground" (selected pieces / walls), View bar "Paint ground" + material + brush radius
+  (m, 0 = one face) on the View collision (move), vertex-coloured by material; undo via geometry snapshot.
+- Next: LP1 imports could carry LP1's own surface material bits (0x8000xxxx, mapping unknown); stock LP2 imports
+  (import_lp2, SBC1 from the library) drop the stock tama materials; lava sinking would be a DLL feature (material
+  or damage volume under the player -> lower / slow), not native.
+- 2026-11-21 (2) LP1 materials: LP1 has none, only flag bits; names from LP1 exe table 0x816530 (28 B records: name,
+  2 floats, bit): 0x100 SNOW, 0x200 GRAND, 0x400 SHELL, 0x800 ANCHOR, 0x1000 VSSTOP, 0x2000 HMSTOP, 0x4000 EMSTOP,
+  0x8000 PLSTOP, 0x10000 CAMNUKE, 0x20000 KANAAMI, 0x40000 CAMATA, 0x80000 VSSTOP, 0x10000000 NONE. Capcom's ports
+  matched face by face (s820 -> online10 Pirate Fortress, s850 -> online15 Frozen Wasteland = a114 collision in
+  arcXmlTmpPC/variable/aArea_ONLINE_15_v.arc, 99% matched): GRAND -> DEEP_SNOW (both), SNOW -> DEEP_SNOW (s850 100%,
+  s820 13%) / ICE (s820 87%), ANCHOR -> mostly METAL, CAMATA -> 0, plain by texture (online10 even has 941 LAVA faces).
+  lp2col.LP1_MATERIAL / lp1_material applies GRAND / SNOW -> 1, ANCHOR -> 3 to flags without a material (export and
+  lp2colview). LP1 s850 import: 28,559 deep-snow bullet faces (LP2's own ~28,400). LP1 Crimson River's lava has no
+  collision flag (LP1 uCharacter mLavaPos / uCtrlCamera mIsLava: trigger not found).
+- Stock LP2 imports: lp2stockmaps writes plain -> 0x3fffff00 and drops word 3, so stock materials are lost (fix: carry
+  the material in SBC1's spare triangle bytes +0x16..0x1b, 0x26 filler in LP1 files, and rebuild the library).
+
+## 2026-11-21 (night): sound emitters BUILT (headless-tested: editor + compile; DLL built + installed; NOT tested in game)
+- Game RE (DX9; all 4 builds in xlive sounds.cpp, ported with sigport): play-at-point FUN_00825aa0 thiscall(sound manager
+  *0x18427fc (sPlanet2Sound), rSoundRequest res, entry no, owner 0, const float pos[4], unit 0) -> bool (audible check
+  FUN_00824210 by the entry's distance, then sSound's command ring FUN_00574e30 -> FUN_0057b440 cmd 1); stop FUN_005754f0
+  (res, no, owner, 0) cmd 2; fetch like FUN_00825ca0 ("Sound\se\<name>"): resource manager *0x18c0c2c vf 0x2c(dti
+  0x18cf910, path, 1), release FUN_0049c070. 446 game callers use the helper (akrid, objects, events).
+- Formats (lp2sfx.py docstring): SREQ v0x12 (count @8, 0xa0 entries @0x34: +0 no, +8 kind 1 wave / 4 random, +0x20 low16
+  wave; then the package / random paths), SPAC v10 (wave count @8, data start @0x1c, RIFF headers from 0x20 with empty
+  data chunks, MS-ADPCM 48k, data back to back; loop = smpl loop end > start), DNRS v2 (0x8c-byte picks: 16 (no, weight)).
+- sfx_catalog.json (lp2sfx.py catalog): 450 requests whose files are all in one archive, 13,939 entries (Ambience 262,
+  Objects 734, Weapons, Voices...). Preview: lp2sfx.py preview -> ffmpeg PCM, cached in user://sfx_preview.
+- Editor sounds.gd: speaker button next to the effect +; markers carry meta "effect" + "sound" (share the effects'
+  toggle / outliner "Effects & sounds"; effects.gd hands sound nodes over). Props: group, search, loops only, Preview,
+  Plays (own / loop / repeat), radius m, interval, random extra. Undo snapshot s[8] = sounds. --sounds-test.
+- lp2mapc add_sounds: request + named files into the main arc, map.json "sound_emitters" [{request, no, pos, radius,
+  loop, interval, jitter}]. DLL sounds.cpp: SoundsSetMap at area load, SoundsFrame from HudUpdate: loops start within
+  radius (retry 1 s until audible) and stop beyond 1.1x radius / next area; one-shots every interval + jitter in radius.
+- Unknowns for the in-game test: whether a loop started with owner 0 keeps its 3D position / stops at area change
+  (we stop ours at the next area load), entries with a 2D flag (+0x70 != 0) play everywhere, volume per entry.

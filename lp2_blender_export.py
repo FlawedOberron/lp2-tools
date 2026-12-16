@@ -26,7 +26,7 @@
 # The template (standard skeleton, materials, textures) is the part's original rModel:
 # custom property "lp2_template" on the part or LPC collection, else the lp2_source of an
 # imported object of that slot, else the 29xx (Femmes Fatales) part.
-import bpy, bmesh, json, os, re, struct, sys
+import bpy, bmesh, json, os, re, struct, sys, time
 from mathutils import Vector
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -607,6 +607,12 @@ def export_sets(outdir, names=None):
         setdir = os.path.join(outdir, f"LPC_{sid}")
         lines.append(f"== {sid}: \"{name}\" ({FACTION_NAMES[fac]})")
         meta = dict(id=sid, name=name, faction=fac, faction_index=FACTIONS[fac], parts={})
+        # the set's identity (Recent Items in the game matches on it): a uid kept on the LPC collection while its id
+        # stays the same, and a version bumped on every export; saved with the .blend
+        if not root.get("lp2_uid") or root.get("lp2_uid_for") != sid:
+            root["lp2_uid"], root["lp2_uid_for"], root["lp2_version"] = os.urandom(16).hex(), sid, 0
+        root["lp2_version"] = int(root.get("lp2_version", 0)) + 1
+        meta.update(uid=str(root["lp2_uid"]), version=int(root["lp2_version"]), packed=int(time.time()))
         for prefix, col in parts.items():
             slot = base_name(col.name).lower()
             if not any(o.type == "MESH" and not o.hide_render for o in col.all_objects):

@@ -3,14 +3,17 @@ r"""Compile a game mode for the xlive mod: <game>/Modes/<name>.lp2mode (the edit
 the runtime graph (lp2mapc.script_manifest's form) that xlive's scripts.cpp loads, plus "var_init": the settings'
 defaults (by variable). A game runs the mode named in mode.txt in its folder (its name, then "setting = value" lines).
 
-  lp2mode.py FILE.lp2mode [...] [--package GAMEMODES_DIR]
+  lp2mode.py FILE.lp2mode [...] [--package GAMEMODES_DIR] [--export OUT.zip]
 
 --package also writes GAMEMODES_DIR/<file name>.zip, the form the game loads (GameModes\<name>.zip, before the older
 Modes\<name>.lp2mode): mode.json (the manifest: format, name, description, base, settings, requires, content) and
 mode.lp2mode (the compiled mode). Files in a "<file name>.content" folder next to the source go in as they are, at
 their paths inside it (for later: pickups, weapons, vehicles; game files under nativePC/).
+--export writes the same package to OUT.zip (to share: others put it in their GameModes folder; the editor's
+File > Export package). A mode with a "uid" (the editor sets one) gets uid, version and packed in the manifest,
+as map packages do.
 """
-import json, os, sys, zipfile
+import json, os, sys, time, zipfile
 
 PACKAGE_FORMAT = 1
 
@@ -63,10 +66,10 @@ def manifest(doc, content):
         "requires": doc.get("requires", {}),
         # for later: what the mode brings (each listed by its path in the zip)
         "content": {"pickups": [], "weapons": [], "vehicles": [], "files": content},
-    }
+    } | ({"uid": str(doc["uid"]), "version": int(doc.get("version", 0)), "packed": int(time.time())} if doc.get("uid") else {})
 
 
-def package(path, doc, out_dir, log=print):
+def package(path, doc, out_dir, log=print, zpath=None):
     stem = os.path.splitext(os.path.basename(path))[0]
     extra = os.path.join(os.path.dirname(os.path.abspath(path)), stem + ".content")
     files = []
@@ -78,8 +81,8 @@ def package(path, doc, out_dir, log=print):
                 if rel.lower() in ("mode.json", "mode.lp2mode") or ".." in rel.split("/"):
                     continue
                 files.append((rel, full))
-    os.makedirs(out_dir, exist_ok=True)
-    zpath = os.path.join(out_dir, stem + ".zip")
+    zpath = zpath or os.path.join(out_dir, stem + ".zip")
+    os.makedirs(os.path.dirname(os.path.abspath(zpath)), exist_ok=True)
     tmp = zpath + ".tmp"
     with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("mode.json", json.dumps(manifest(doc, [r for r, _ in files]), indent="\t"))
@@ -93,10 +96,14 @@ def package(path, doc, out_dir, log=print):
 
 def main():
     args = sys.argv[1:]
-    out_dir = None
+    out_dir = export = None
     if "--package" in args:
         i = args.index("--package")
         out_dir = args[i + 1]
+        del args[i:i + 2]
+    if "--export" in args:
+        i = args.index("--export")
+        export = args[i + 1]
         del args[i:i + 2]
     for path in args:
         doc = json.load(open(path))
@@ -105,6 +112,8 @@ def main():
         print(f"{path}: compiled, {len(doc['compiled']['nodes'])} node(s), {len(doc['compiled']['var_names'])} variable(s)")
         if out_dir:
             package(path, doc, out_dir)
+        if export:
+            package(path, doc, None, zpath=export)
 
 
 if __name__ == "__main__":

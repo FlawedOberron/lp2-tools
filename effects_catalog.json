@@ -1,0 +1,2342 @@
+[
+ {
+  "key": "00:effect\\efl_scr\\online\\online_00\\online00_fallout_fs1",
+  "map": "00",
+  "map_name": "Desecration",
+  "path": "effect\\efl_SCR\\online\\online_00\\online00_fallout_fs1",
+  "name": "online00_fallout_fs1",
+  "files": 1,
+  "kb": 1,
+  "placed": 1
+ },
+ {
+  "key": "00:effect\\efl_scr\\online\\online_00\\online00_fallout_fs2",
+  "map": "00",
+  "map_name": "Desecration",
+  "path": "effect\\efl_SCR\\online\\online_00\\online00_fallout_fs2",
+  "name": "online00_fallout_fs2",
+  "files": 1,
+  "kb": 1,
+  "placed": 2
+ },
+ {
+  "key": "00:effect\\efl_scr\\online\\online_00\\online00_fallout_fs3",
+  "map": "00",
+  "map_name": "Desecration",
+  "path": "effect\\efl_SCR\\online\\online_00\\online00_fallout_fs3",
+  "name": "online00_fallout_fs3",
+  "files": 1,
+  "kb": 1,
+  "placed": 1
+ },
+ {
+  "key": "00:effect\\efl_scr\\online\\online_00\\online00_fallout_fs4",
+  "map": "00",
+  "map_name": "Desecration",
+  "path": "effect\\efl_SCR\\online\\online_00\\online00_fallout_fs4",
+  "name": "online00_fallout_fs4",
+  "files": 1,
+  "kb": 1,
+  "placed": 1
+ },
+ {
+  "key": "00:effect\\efl_scr\\online\\online_00\\online00_fallout_fs5",
+  "map": "00",
+  "map_name": "Desecration",
+  "path": "effect\\efl_SCR\\online\\online_00\\online00_fallout_fs5",
+  "name": "online00_fallout_fs5",
+  "files": 1,
+  "kb": 1,
+  "placed": 1
+ },
+ {
+  "key": "00:effect\\efl_scr\\online\\online_00\\online00_fallout_fs6",
+  "map": "00",
+  "map_name": "Desecration",
+  "path": "effect\\efl_SCR\\online\\online_00\\online00_fallout_fs6",
+  "name": "online00_fallout_fs6",
+  "files": 1,
+  "kb": 1,
+  "placed": 1
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_11\\area1-11_lensflare",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_11\\area1-11_Lensflare",
+  "name": "area1-11_Lensflare",
+  "files": 1,
+  "kb": 3,
+  "placed": 1
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_11\\area111_fesrain0",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_11\\area111_FESrain0",
+  "name": "area111_FESrain0",
+  "files": 4,
+  "kb": 90,
+  "placed": 1
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_11\\area111_fesrain1",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_11\\area111_FESrain1",
+  "name": "area111_FESrain1",
+  "files": 4,
+  "kb": 90,
+  "placed": 1
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_11\\area111_fesrain10",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_11\\area111_FESrain10",
+  "name": "area111_FESrain10",
+  "files": 4,
+  "kb": 90,
+  "placed": 1
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_11\\area111_fesrain11",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_11\\area111_FESrain11",
+  "name": "area111_FESrain11",
+  "files": 4,
+  "kb": 90,
+  "placed": 1
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_11\\area111_fesrain2",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_11\\area111_FESrain2",
+  "name": "area111_FESrain2",
+  "files": 4,
+  "kb": 90,
+  "placed": 1
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_11\\area111_fesrain3",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_11\\area111_FESrain3",
+  "name": "area111_FESrain3",
+  "files": 4,
+  "kb": 90,
+  "placed": 1
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_11\\area111_fesrain4",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_11\\area111_FESrain4",
+  "name": "area111_FESrain4",
+  "files": 4,
+  "kb": 90,
+  "placed": 1
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_11\\area111_fesrain5",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_11\\area111_FESrain5",
+  "name": "area111_FESrain5",
+  "files": 4,
+  "kb": 91,
+  "placed": 1
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_11\\area111_fesrain6",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_11\\area111_FESrain6",
+  "name": "area111_FESrain6",
+  "files": 4,
+  "kb": 90,
+  "placed": 1
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_11\\area111_fesrain7",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_11\\area111_FESrain7",
+  "name": "area111_FESrain7",
+  "files": 4,
+  "kb": 90,
+  "placed": 1
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_11\\area111_fesrain8",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_11\\area111_FESrain8",
+  "name": "area111_FESrain8",
+  "files": 4,
+  "kb": 90,
+  "placed": 1
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_11\\area111_fesrain9",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_11\\area111_FESrain9",
+  "name": "area111_FESrain9",
+  "files": 4,
+  "kb": 90,
+  "placed": 1
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\area4-10_lensflare",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\area4-10_Lensflare",
+  "name": "area4-10_Lensflare",
+  "files": 1,
+  "kb": 2,
+  "placed": 1
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\area4-10_lensura",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\area4-10_LensUra",
+  "name": "area4-10_LensUra",
+  "files": 1,
+  "kb": 1,
+  "placed": 1
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_00",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_00",
+  "name": "a413_00",
+  "files": 1,
+  "kb": 2,
+  "placed": 1
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_25",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_25",
+  "name": "a413_25",
+  "files": 6,
+  "kb": 7,
+  "placed": 1
+ },
+ {
+  "key": "11:effect\\efl_scr\\online\\online_11\\on11_awa00",
+  "map": "11",
+  "map_name": "Back to the Island",
+  "path": "effect\\efl_SCR\\online\\online_11\\on11_awa00",
+  "name": "on11_awa00",
+  "files": 1,
+  "kb": 37,
+  "placed": 1
+ },
+ {
+  "key": "15:effect\\efl_scr\\online\\online_11\\on11_awa00",
+  "map": "15",
+  "map_name": "Frozen Wasteland",
+  "path": "effect\\efl_SCR\\online\\online_11\\on11_awa00",
+  "name": "on11_awa00",
+  "files": 1,
+  "kb": 37,
+  "placed": 1
+ },
+ {
+  "key": "00:effect\\efl_scr\\area4_underwater0",
+  "map": "00",
+  "map_name": "Desecration",
+  "path": "effect\\efl_SCR\\area4_UnderWater0",
+  "name": "area4_UnderWater0",
+  "files": 1,
+  "kb": 9,
+  "placed": 0
+ },
+ {
+  "key": "00:effect\\efl_scr\\online\\online_00\\o00_enkeimoya",
+  "map": "00",
+  "map_name": "Desecration",
+  "path": "effect\\efl_SCR\\online\\online_00\\o00_enkeimoya",
+  "name": "o00_enkeimoya",
+  "files": 1,
+  "kb": 2,
+  "placed": 0
+ },
+ {
+  "key": "00:effect\\efl_scr\\online\\online_00\\online00_fallout",
+  "map": "00",
+  "map_name": "Desecration",
+  "path": "effect\\efl_SCR\\online\\online_00\\online00_fallout",
+  "name": "online00_fallout",
+  "files": 1,
+  "kb": 5,
+  "placed": 0
+ },
+ {
+  "key": "00:effect\\efl_scr\\online\\online_00\\online00_lensflare",
+  "map": "00",
+  "map_name": "Desecration",
+  "path": "effect\\efl_SCR\\online\\online_00\\online00_Lensflare",
+  "name": "online00_Lensflare",
+  "files": 1,
+  "kb": 2,
+  "placed": 0
+ },
+ {
+  "key": "00:effect\\efl_scr\\online\\online_00\\online00_zblur",
+  "map": "00",
+  "map_name": "Desecration",
+  "path": "effect\\efl_SCR\\online\\online_00\\online00_zblur",
+  "name": "online00_zblur",
+  "files": 2,
+  "kb": 1,
+  "placed": 0
+ },
+ {
+  "key": "01:effect\\efl_scr\\area1_rain_hane",
+  "map": "01",
+  "map_name": "Turbulent Jungle",
+  "path": "effect\\efl_SCR\\area1_rain_hane",
+  "name": "area1_rain_hane",
+  "files": 1,
+  "kb": 2,
+  "placed": 0
+ },
+ {
+  "key": "01:effect\\efl_scr\\online\\online_01\\o01_kawahane1",
+  "map": "01",
+  "map_name": "Turbulent Jungle",
+  "path": "effect\\efl_SCR\\online\\online_01\\o01_kawahane1",
+  "name": "o01_kawahane1",
+  "files": 1,
+  "kb": 13,
+  "placed": 0
+ },
+ {
+  "key": "01:effect\\efl_scr\\online\\online_01\\on01_amadare0",
+  "map": "01",
+  "map_name": "Turbulent Jungle",
+  "path": "effect\\efl_SCR\\online\\online_01\\on01_amadare0",
+  "name": "on01_amadare0",
+  "files": 1,
+  "kb": 4,
+  "placed": 0
+ },
+ {
+  "key": "01:effect\\efl_scr\\online\\online_01\\on01_haisui",
+  "map": "01",
+  "map_name": "Turbulent Jungle",
+  "path": "effect\\efl_SCR\\online\\online_01\\on01_haisui",
+  "name": "on01_haisui",
+  "files": 1,
+  "kb": 5,
+  "placed": 0
+ },
+ {
+  "key": "01:effect\\efl_scr\\online\\online_01\\on01_lensflare",
+  "map": "01",
+  "map_name": "Turbulent Jungle",
+  "path": "effect\\efl_SCR\\online\\online_01\\on01_Lensflare",
+  "name": "on01_Lensflare",
+  "files": 1,
+  "kb": 3,
+  "placed": 0
+ },
+ {
+  "key": "01:effect\\efl_scr\\online\\online_01\\on01_rain",
+  "map": "01",
+  "map_name": "Turbulent Jungle",
+  "path": "effect\\efl_SCR\\online\\online_01\\on01_rain",
+  "name": "on01_rain",
+  "files": 4,
+  "kb": 101,
+  "placed": 0
+ },
+ {
+  "key": "01:effect\\efl_scr\\online\\online_01\\on01_sora",
+  "map": "01",
+  "map_name": "Turbulent Jungle",
+  "path": "effect\\efl_SCR\\online\\online_01\\on01_sora",
+  "name": "on01_sora",
+  "files": 2,
+  "kb": 6,
+  "placed": 0
+ },
+ {
+  "key": "01:effect\\efl_scr\\online\\online_01\\on01_taki00",
+  "map": "01",
+  "map_name": "Turbulent Jungle",
+  "path": "effect\\efl_SCR\\online\\online_01\\on01_taki00",
+  "name": "on01_taki00",
+  "files": 1,
+  "kb": 9,
+  "placed": 0
+ },
+ {
+  "key": "02:effect\\efl_scr\\online\\online_02\\on02_awa00",
+  "map": "02",
+  "map_name": "Kraftwerk",
+  "path": "effect\\efl_SCR\\online\\online_02\\on02_awa00",
+  "name": "on02_awa00",
+  "files": 1,
+  "kb": 19,
+  "placed": 0
+ },
+ {
+  "key": "02:effect\\efl_scr\\online\\online_02\\on02_awa01",
+  "map": "02",
+  "map_name": "Kraftwerk",
+  "path": "effect\\efl_SCR\\online\\online_02\\on02_awa01",
+  "name": "on02_awa01",
+  "files": 1,
+  "kb": 20,
+  "placed": 0
+ },
+ {
+  "key": "02:effect\\efl_scr\\online\\online_02\\on02_cloud00",
+  "map": "02",
+  "map_name": "Kraftwerk",
+  "path": "effect\\efl_SCR\\online\\online_02\\on02_cloud00",
+  "name": "on02_cloud00",
+  "files": 1,
+  "kb": 1,
+  "placed": 0
+ },
+ {
+  "key": "02:effect\\efl_scr\\online\\online_02\\on02_cm_un00",
+  "map": "02",
+  "map_name": "Kraftwerk",
+  "path": "effect\\efl_SCR\\online\\online_02\\on02_cm_un00",
+  "name": "on02_cm_un00",
+  "files": 1,
+  "kb": 6,
+  "placed": 0
+ },
+ {
+  "key": "02:effect\\efl_scr\\online\\online_02\\on02_light00",
+  "map": "02",
+  "map_name": "Kraftwerk",
+  "path": "effect\\efl_SCR\\online\\online_02\\on02_light00",
+  "name": "on02_light00",
+  "files": 3,
+  "kb": 219,
+  "placed": 0
+ },
+ {
+  "key": "02:effect\\efl_scr\\online\\online_02\\on02_light01",
+  "map": "02",
+  "map_name": "Kraftwerk",
+  "path": "effect\\efl_SCR\\online\\online_02\\on02_light01",
+  "name": "on02_light01",
+  "files": 1,
+  "kb": 9,
+  "placed": 0
+ },
+ {
+  "key": "02:effect\\efl_scr\\online\\online_02\\on02_mizu00",
+  "map": "02",
+  "map_name": "Kraftwerk",
+  "path": "effect\\efl_SCR\\online\\online_02\\on02_mizu00",
+  "name": "on02_mizu00",
+  "files": 5,
+  "kb": 44,
+  "placed": 0
+ },
+ {
+  "key": "02:effect\\efl_scr\\online\\online_02\\on02_shower00",
+  "map": "02",
+  "map_name": "Kraftwerk",
+  "path": "effect\\efl_SCR\\online\\online_02\\on02_shower00",
+  "name": "on02_shower00",
+  "files": 1,
+  "kb": 46,
+  "placed": 0
+ },
+ {
+  "key": "02:effect\\efl_scr\\online\\online_02\\on02_shower01",
+  "map": "02",
+  "map_name": "Kraftwerk",
+  "path": "effect\\efl_SCR\\online\\online_02\\on02_shower01",
+  "name": "on02_shower01",
+  "files": 1,
+  "kb": 42,
+  "placed": 0
+ },
+ {
+  "key": "02:effect\\efl_scr\\online\\online_02\\on02_shower02",
+  "map": "02",
+  "map_name": "Kraftwerk",
+  "path": "effect\\efl_SCR\\online\\online_02\\on02_shower02",
+  "name": "on02_shower02",
+  "files": 1,
+  "kb": 42,
+  "placed": 0
+ },
+ {
+  "key": "02:effect\\efl_scr\\online\\online_02\\on02_shower03",
+  "map": "02",
+  "map_name": "Kraftwerk",
+  "path": "effect\\efl_SCR\\online\\online_02\\on02_shower03",
+  "name": "on02_shower03",
+  "files": 1,
+  "kb": 45,
+  "placed": 0
+ },
+ {
+  "key": "02:effect\\efl_scr\\online\\online_02\\on02_smoke00",
+  "map": "02",
+  "map_name": "Kraftwerk",
+  "path": "effect\\efl_SCR\\online\\online_02\\on02_smoke00",
+  "name": "on02_smoke00",
+  "files": 1,
+  "kb": 5,
+  "placed": 0
+ },
+ {
+  "key": "02:effect\\efl_scr\\online\\online_02\\on02_smoke01",
+  "map": "02",
+  "map_name": "Kraftwerk",
+  "path": "effect\\efl_SCR\\online\\online_02\\on02_smoke01",
+  "name": "on02_smoke01",
+  "files": 1,
+  "kb": 8,
+  "placed": 0
+ },
+ {
+  "key": "02:effect\\efl_scr\\online\\online_02\\on02_smoke01_hiru",
+  "map": "02",
+  "map_name": "Kraftwerk",
+  "path": "effect\\efl_SCR\\online\\online_02\\on02_smoke01_hiru",
+  "name": "on02_smoke01_hiru",
+  "files": 1,
+  "kb": 7,
+  "placed": 0
+ },
+ {
+  "key": "02:effect\\efl_scr\\online\\online_02\\on02_smoke02",
+  "map": "02",
+  "map_name": "Kraftwerk",
+  "path": "effect\\efl_SCR\\online\\online_02\\on02_smoke02",
+  "name": "on02_smoke02",
+  "files": 4,
+  "kb": 28,
+  "placed": 0
+ },
+ {
+  "key": "02:effect\\efl_scr\\online\\online_02\\on02_smoke02_hiru",
+  "map": "02",
+  "map_name": "Kraftwerk",
+  "path": "effect\\efl_SCR\\online\\online_02\\on02_smoke02_hiru",
+  "name": "on02_smoke02_hiru",
+  "files": 4,
+  "kb": 27,
+  "placed": 0
+ },
+ {
+  "key": "02:effect\\efl_scr\\online\\online_02\\on02_sun00",
+  "map": "02",
+  "map_name": "Kraftwerk",
+  "path": "effect\\efl_SCR\\online\\online_02\\on02_sun00",
+  "name": "on02_sun00",
+  "files": 1,
+  "kb": 4,
+  "placed": 0
+ },
+ {
+  "key": "02:effect\\efl_scr\\online\\online_02\\on02_yura00",
+  "map": "02",
+  "map_name": "Kraftwerk",
+  "path": "effect\\efl_SCR\\online\\online_02\\on02_yura00",
+  "name": "on02_yura00",
+  "files": 3,
+  "kb": 197,
+  "placed": 0
+ },
+ {
+  "key": "02:effect\\efl_scr\\online\\online_02\\on02_zblur_plane",
+  "map": "02",
+  "map_name": "Kraftwerk",
+  "path": "effect\\efl_SCR\\online\\online_02\\on02_zblur_plane",
+  "name": "on02_zblur_plane",
+  "files": 2,
+  "kb": 1,
+  "placed": 0
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_11\\a111_amadare0",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_11\\a111_amadare0",
+  "name": "a111_amadare0",
+  "files": 1,
+  "kb": 8,
+  "placed": 0
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_11\\a111_lamp00",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_11\\a111_lamp00",
+  "name": "a111_lamp00",
+  "files": 1,
+  "kb": 15,
+  "placed": 0
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_11\\a111_light00",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_11\\a111_light00",
+  "name": "a111_light00",
+  "files": 1,
+  "kb": 8,
+  "placed": 0
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_11\\a111_sora",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_11\\a111_sora",
+  "name": "a111_sora",
+  "files": 2,
+  "kb": 6,
+  "placed": 0
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_01\\area1-01_ak_mure00",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_01\\area1-01_ak_mure00",
+  "name": "area1-01_ak_mure00",
+  "files": 1,
+  "kb": 4,
+  "placed": 0
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_02\\area1-02_ak_mure00",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_02\\area1-02_ak_mure00",
+  "name": "area1-02_ak_mure00",
+  "files": 1,
+  "kb": 4,
+  "placed": 0
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_02\\area1-02_ak_mure01",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_02\\area1-02_ak_mure01",
+  "name": "area1-02_ak_mure01",
+  "files": 2,
+  "kb": 5,
+  "placed": 0
+ },
+ {
+  "key": "03:effect\\efl_scr\\aarea_1\\aarea_1_1_11\\area1-11_taki00",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\aArea_1\\aArea_1_1_11\\area1-11_taki00",
+  "name": "area1-11_taki00",
+  "files": 1,
+  "kb": 13,
+  "placed": 0
+ },
+ {
+  "key": "03:effect\\efl_scr\\area1_rain",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\area1_rain",
+  "name": "area1_rain",
+  "files": 4,
+  "kb": 99,
+  "placed": 0
+ },
+ {
+  "key": "03:effect\\efl_scr\\area1_rain_hane",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\area1_rain_hane",
+  "name": "area1_rain_hane",
+  "files": 1,
+  "kb": 2,
+  "placed": 0
+ },
+ {
+  "key": "03:effect\\efl_scr\\area4_underwater0",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\area4_UnderWater0",
+  "name": "area4_UnderWater0",
+  "files": 1,
+  "kb": 9,
+  "placed": 0
+ },
+ {
+  "key": "03:effect\\efl_scr\\online\\online_03\\on03_lamp00",
+  "map": "03",
+  "map_name": "The Great Outdoors",
+  "path": "effect\\efl_SCR\\online\\online_03\\on03_lamp00",
+  "name": "on03_lamp00",
+  "files": 3,
+  "kb": 348,
+  "placed": 0
+ },
+ {
+  "key": "04:effect\\efl_scr\\aarea_4\\aarea_4_04\\a404_cloud",
+  "map": "04",
+  "map_name": "Dockyard Battle",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_04\\a404_cloud",
+  "name": "a404_cloud",
+  "files": 1,
+  "kb": 4,
+  "placed": 0
+ },
+ {
+  "key": "04:effect\\efl_scr\\aarea_4\\aarea_4_04\\a404_col",
+  "map": "04",
+  "map_name": "Dockyard Battle",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_04\\a404_col",
+  "name": "a404_col",
+  "files": 1,
+  "kb": 3,
+  "placed": 0
+ },
+ {
+  "key": "04:effect\\efl_scr\\aarea_4\\aarea_4_04\\a404_en_spotlght",
+  "map": "04",
+  "map_name": "Dockyard Battle",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_04\\a404_en_spotlght",
+  "name": "a404_en_spotlght",
+  "files": 1,
+  "kb": 17,
+  "placed": 0
+ },
+ {
+  "key": "04:effect\\efl_scr\\aarea_4\\aarea_4_04\\a404_fukikomi",
+  "map": "04",
+  "map_name": "Dockyard Battle",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_04\\a404_fukikomi",
+  "name": "a404_fukikomi",
+  "files": 2,
+  "kb": 19,
+  "placed": 0
+ },
+ {
+  "key": "04:effect\\efl_scr\\aarea_4\\aarea_4_04\\a404_hibana",
+  "map": "04",
+  "map_name": "Dockyard Battle",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_04\\a404_hibana",
+  "name": "a404_hibana",
+  "files": 4,
+  "kb": 410,
+  "placed": 0
+ },
+ {
+  "key": "04:effect\\efl_scr\\aarea_4\\aarea_4_04\\a404_lightmodel",
+  "map": "04",
+  "map_name": "Dockyard Battle",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_04\\a404_lightmodel",
+  "name": "a404_lightmodel",
+  "files": 2,
+  "kb": 219,
+  "placed": 0
+ },
+ {
+  "key": "04:effect\\efl_scr\\aarea_4\\aarea_4_04\\a404_nami",
+  "map": "04",
+  "map_name": "Dockyard Battle",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_04\\a404_nami",
+  "name": "a404_nami",
+  "files": 1,
+  "kb": 6,
+  "placed": 0
+ },
+ {
+  "key": "04:effect\\efl_scr\\aarea_4\\aarea_4_04\\a404_normallght01",
+  "map": "04",
+  "map_name": "Dockyard Battle",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_04\\a404_normallght01",
+  "name": "a404_normallght01",
+  "files": 1,
+  "kb": 24,
+  "placed": 0
+ },
+ {
+  "key": "04:effect\\efl_scr\\aarea_4\\aarea_4_04\\a404_redlght00",
+  "map": "04",
+  "map_name": "Dockyard Battle",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_04\\a404_redlght00",
+  "name": "a404_redlght00",
+  "files": 1,
+  "kb": 29,
+  "placed": 0
+ },
+ {
+  "key": "04:effect\\efl_scr\\aarea_4\\aarea_4_04\\a404_smoke",
+  "map": "04",
+  "map_name": "Dockyard Battle",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_04\\a404_smoke",
+  "name": "a404_smoke",
+  "files": 1,
+  "kb": 6,
+  "placed": 0
+ },
+ {
+  "key": "04:effect\\efl_scr\\aarea_4\\aarea_4_04\\a404_spotlght00",
+  "map": "04",
+  "map_name": "Dockyard Battle",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_04\\a404_spotlght00",
+  "name": "a404_spotlght00",
+  "files": 1,
+  "kb": 41,
+  "placed": 0
+ },
+ {
+  "key": "04:effect\\efl_scr\\aarea_4\\aarea_4_04\\a404_spotlght01",
+  "map": "04",
+  "map_name": "Dockyard Battle",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_04\\a404_spotlght01",
+  "name": "a404_spotlght01",
+  "files": 1,
+  "kb": 39,
+  "placed": 0
+ },
+ {
+  "key": "04:effect\\efl_scr\\aarea_4\\aarea_4_04\\a404_spotlght02",
+  "map": "04",
+  "map_name": "Dockyard Battle",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_04\\a404_spotlght02",
+  "name": "a404_spotlght02",
+  "files": 1,
+  "kb": 59,
+  "placed": 0
+ },
+ {
+  "key": "04:effect\\efl_scr\\aarea_4\\aarea_4_04\\a404_spotlght03",
+  "map": "04",
+  "map_name": "Dockyard Battle",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_04\\a404_spotlght03",
+  "name": "a404_spotlght03",
+  "files": 1,
+  "kb": 52,
+  "placed": 0
+ },
+ {
+  "key": "04:effect\\efl_scr\\aarea_4\\aarea_4_04\\a404_spotlght04",
+  "map": "04",
+  "map_name": "Dockyard Battle",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_04\\a404_spotlght04",
+  "name": "a404_spotlght04",
+  "files": 1,
+  "kb": 21,
+  "placed": 0
+ },
+ {
+  "key": "04:effect\\efl_scr\\aarea_4\\aarea_4_04\\a404_spotlght05",
+  "map": "04",
+  "map_name": "Dockyard Battle",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_04\\a404_spotlght05",
+  "name": "a404_spotlght05",
+  "files": 1,
+  "kb": 17,
+  "placed": 0
+ },
+ {
+  "key": "04:effect\\efl_scr\\online\\online_04\\on04_bigsptlght",
+  "map": "04",
+  "map_name": "Dockyard Battle",
+  "path": "effect\\efl_SCR\\ONLINE\\ONLINE_04\\ON04_BIGSPTLGHT",
+  "name": "ON04_BIGSPTLGHT",
+  "files": 1,
+  "kb": 33,
+  "placed": 0
+ },
+ {
+  "key": "04:effect\\efl_scr\\aarea_4\\aarea_4_04\\s404_amadare_00",
+  "map": "04",
+  "map_name": "Dockyard Battle",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_04\\s404_amadare_00",
+  "name": "s404_amadare_00",
+  "files": 1,
+  "kb": 3,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_08\\408_zaban1",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_08\\408_zaban1",
+  "name": "408_zaban1",
+  "files": 4,
+  "kb": 697,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_08\\408_zaban2",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_08\\408_zaban2",
+  "name": "408_zaban2",
+  "files": 4,
+  "kb": 695,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_08\\408_zaban3",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_08\\408_zaban3",
+  "name": "408_zaban3",
+  "files": 4,
+  "kb": 695,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_08\\408_zaban4",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_08\\408_zaban4",
+  "name": "408_zaban4",
+  "files": 4,
+  "kb": 696,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_08\\408_zaban5",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_08\\408_zaban5",
+  "name": "408_zaban5",
+  "files": 4,
+  "kb": 699,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_07\\a407_rakurai2",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_07\\a407_rakurai2",
+  "name": "a407_rakurai2",
+  "files": 4,
+  "kb": 801,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_07\\a407_rakurai3",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_07\\a407_rakurai3",
+  "name": "a407_rakurai3",
+  "files": 4,
+  "kb": 800,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_07\\a407_rakurai3b",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_07\\a407_rakurai3b",
+  "name": "a407_rakurai3b",
+  "files": 4,
+  "kb": 799,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_07\\a407_rakurai4",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_07\\a407_rakurai4",
+  "name": "a407_rakurai4",
+  "files": 4,
+  "kb": 799,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_08\\a408_arashi0",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_08\\a408_arashi0",
+  "name": "a408_arashi0",
+  "files": 1,
+  "kb": 2,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_08\\a408_enkeimoya",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_08\\a408_enkeimoya",
+  "name": "a408_enkeimoya",
+  "files": 1,
+  "kb": 1,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_08\\a408_fuchi",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_08\\a408_fuchi",
+  "name": "a408_fuchi",
+  "files": 2,
+  "kb": 14,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_08\\a408_hiraisin2",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_08\\a408_hiraisin2",
+  "name": "a408_hiraisin2",
+  "files": 1,
+  "kb": 10,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_08\\a408_hiraisin2b",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_08\\a408_hiraisin2b",
+  "name": "a408_hiraisin2b",
+  "files": 1,
+  "kb": 12,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_08\\a408_rakurai2",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_08\\a408_rakurai2",
+  "name": "a408_rakurai2",
+  "files": 4,
+  "kb": 698,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_08\\a408_rakurai3",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_08\\a408_rakurai3",
+  "name": "a408_rakurai3",
+  "files": 4,
+  "kb": 697,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_08\\a408_rakurai3b",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_08\\a408_rakurai3b",
+  "name": "a408_rakurai3b",
+  "files": 4,
+  "kb": 696,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_08\\a408_rakurai4",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_08\\a408_rakurai4",
+  "name": "a408_rakurai4",
+  "files": 4,
+  "kb": 696,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_08\\a408_taki00",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_08\\a408_taki00",
+  "name": "a408_taki00",
+  "files": 1,
+  "kb": 10,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\aarea_4\\aarea_4_08\\a408_taki01",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_08\\a408_taki01",
+  "name": "a408_taki01",
+  "files": 1,
+  "kb": 5,
+  "placed": 0
+ },
+ {
+  "key": "05:effect\\efl_scr\\area4_underwater0",
+  "map": "05",
+  "map_name": "Thunderpeal Precipice",
+  "path": "effect\\efl_SCR\\area4_UnderWater0",
+  "name": "area4_UnderWater0",
+  "files": 1,
+  "kb": 9,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\a410_darkray_00",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\a410_darkray_00",
+  "name": "a410_darkray_00",
+  "files": 1,
+  "kb": 3,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\a410_darkray_01",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\a410_darkray_01",
+  "name": "a410_darkray_01",
+  "files": 1,
+  "kb": 2,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\a410_darkray_02",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\a410_darkray_02",
+  "name": "a410_darkray_02",
+  "files": 1,
+  "kb": 4,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\a410_darkray_03",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\a410_darkray_03",
+  "name": "a410_darkray_03",
+  "files": 1,
+  "kb": 1,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\a410_godkray_01",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\a410_godkray_01",
+  "name": "a410_godkray_01",
+  "files": 1,
+  "kb": 3,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\a410_godray_00",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\a410_godray_00",
+  "name": "a410_godray_00",
+  "files": 1,
+  "kb": 4,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\a410_lamp00",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\a410_lamp00",
+  "name": "a410_lamp00",
+  "files": 1,
+  "kb": 49,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\a410_lamp01",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\a410_lamp01",
+  "name": "a410_lamp01",
+  "files": 1,
+  "kb": 23,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\a410_lamp02",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\a410_lamp02",
+  "name": "a410_lamp02",
+  "files": 1,
+  "kb": 5,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\a410_lamp03",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\a410_lamp03",
+  "name": "a410_lamp03",
+  "files": 1,
+  "kb": 33,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\a410_lamp04",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\a410_lamp04",
+  "name": "a410_lamp04",
+  "files": 1,
+  "kb": 74,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\a410_lamp05",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\a410_lamp05",
+  "name": "a410_lamp05",
+  "files": 1,
+  "kb": 40,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\a410_lamp_tower00",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\a410_lamp_tower00",
+  "name": "a410_lamp_tower00",
+  "files": 1,
+  "kb": 37,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\a410_lamp_tower01",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\a410_lamp_tower01",
+  "name": "a410_lamp_tower01",
+  "files": 1,
+  "kb": 55,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\a410_smoke00",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\a410_smoke00",
+  "name": "a410_smoke00",
+  "files": 1,
+  "kb": 8,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\area410_enkeimoya1",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\area410_enkeimoya1",
+  "name": "area410_enkeimoya1",
+  "files": 1,
+  "kb": 1,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\area410_moya1",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\area410_moya1",
+  "name": "area410_moya1",
+  "files": 1,
+  "kb": 1,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\area410_snow",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\area410_snow",
+  "name": "area410_snow",
+  "files": 1,
+  "kb": 9,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\area4_underwater0",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\area4_UnderWater0",
+  "name": "area4_UnderWater0",
+  "files": 1,
+  "kb": 9,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\online06_lamp00",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\online06_lamp00",
+  "name": "online06_lamp00",
+  "files": 1,
+  "kb": 52,
+  "placed": 0
+ },
+ {
+  "key": "06:effect\\efl_scr\\aarea_4\\aarea_4_10\\zbluer_water",
+  "map": "06",
+  "map_name": "Dual Complex",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\Zbluer_water",
+  "name": "Zbluer_water",
+  "files": 2,
+  "kb": 1,
+  "placed": 0
+ },
+ {
+  "key": "07:effect\\efl_scr\\online\\online_07\\07_ogw_sun",
+  "map": "07",
+  "map_name": "NEOS",
+  "path": "effect\\efl_SCR\\online\\online_07\\07_ogw_sun",
+  "name": "07_ogw_sun",
+  "files": 2,
+  "kb": 6,
+  "placed": 0
+ },
+ {
+  "key": "07:effect\\efl_scr\\online\\online_07\\07_ogw_sun_sen",
+  "map": "07",
+  "map_name": "NEOS",
+  "path": "effect\\efl_SCR\\online\\online_07\\07_ogw_sun_sen",
+  "name": "07_ogw_sun_sen",
+  "files": 4,
+  "kb": 17,
+  "placed": 0
+ },
+ {
+  "key": "07:effect\\efl_scr\\aarea_6\\aarea_6_03\\a502_yudoutou",
+  "map": "07",
+  "map_name": "NEOS",
+  "path": "effect\\efl_SCR\\aArea_6\\aArea_6_03\\a502_yudoutou",
+  "name": "a502_yudoutou",
+  "files": 5,
+  "kb": 226,
+  "placed": 0
+ },
+ {
+  "key": "07:effect\\efl_scr\\aarea_6\\aarea_6_03\\a603_cloud",
+  "map": "07",
+  "map_name": "NEOS",
+  "path": "effect\\efl_SCR\\aArea_6\\aArea_6_03\\a603_cloud",
+  "name": "a603_cloud",
+  "files": 1,
+  "kb": 9,
+  "placed": 0
+ },
+ {
+  "key": "07:effect\\efl_scr\\aarea_6\\aarea_6_03\\a603_kidouev",
+  "map": "07",
+  "map_name": "NEOS",
+  "path": "effect\\efl_SCR\\aArea_6\\aArea_6_03\\a603_kidouev",
+  "name": "a603_kidouev",
+  "files": 1,
+  "kb": 33,
+  "placed": 0
+ },
+ {
+  "key": "07:effect\\efl_scr\\aarea_6\\aarea_6_03\\a603_red_light",
+  "map": "07",
+  "map_name": "NEOS",
+  "path": "effect\\efl_SCR\\aArea_6\\aArea_6_03\\a603_red_light",
+  "name": "a603_red_light",
+  "files": 1,
+  "kb": 2,
+  "placed": 0
+ },
+ {
+  "key": "07:effect\\efl_scr\\aarea_6\\aarea_6_03\\a603_rokkaku",
+  "map": "07",
+  "map_name": "NEOS",
+  "path": "effect\\efl_SCR\\aArea_6\\aArea_6_03\\a603_rokkaku",
+  "name": "a603_rokkaku",
+  "files": 2,
+  "kb": 39,
+  "placed": 0
+ },
+ {
+  "key": "07:effect\\efl_scr\\aarea_6\\aarea_6_03\\a603_so_ra",
+  "map": "07",
+  "map_name": "NEOS",
+  "path": "effect\\efl_SCR\\aArea_6\\aArea_6_03\\a603_so_ra",
+  "name": "a603_so_ra",
+  "files": 1,
+  "kb": 45,
+  "placed": 0
+ },
+ {
+  "key": "07:effect\\efl_scr\\aarea_6\\aarea_6_03\\a603_spotlight00",
+  "map": "07",
+  "map_name": "NEOS",
+  "path": "effect\\efl_SCR\\aArea_6\\aArea_6_03\\a603_spotlight00",
+  "name": "a603_spotlight00",
+  "files": 1,
+  "kb": 22,
+  "placed": 0
+ },
+ {
+  "key": "07:effect\\efl_scr\\aarea_6\\aarea_6_03\\a603_spotlight01",
+  "map": "07",
+  "map_name": "NEOS",
+  "path": "effect\\efl_SCR\\aArea_6\\aArea_6_03\\a603_spotlight01",
+  "name": "a603_spotlight01",
+  "files": 1,
+  "kb": 13,
+  "placed": 0
+ },
+ {
+  "key": "07:effect\\efl_scr\\aarea_6\\aarea_6_03\\a603_spotlight02",
+  "map": "07",
+  "map_name": "NEOS",
+  "path": "effect\\efl_SCR\\aArea_6\\aArea_6_03\\a603_spotlight02",
+  "name": "a603_spotlight02",
+  "files": 1,
+  "kb": 37,
+  "placed": 0
+ },
+ {
+  "key": "07:effect\\efl_scr\\aarea_6\\aarea_6_03\\a603_spotlight03",
+  "map": "07",
+  "map_name": "NEOS",
+  "path": "effect\\efl_SCR\\aArea_6\\aArea_6_03\\a603_spotlight03",
+  "name": "a603_spotlight03",
+  "files": 1,
+  "kb": 27,
+  "placed": 0
+ },
+ {
+  "key": "07:effect\\efl_scr\\aarea_6\\aarea_6_03\\a603_spotlight04",
+  "map": "07",
+  "map_name": "NEOS",
+  "path": "effect\\efl_SCR\\aArea_6\\aArea_6_03\\a603_spotlight04",
+  "name": "a603_spotlight04",
+  "files": 1,
+  "kb": 33,
+  "placed": 0
+ },
+ {
+  "key": "07:effect\\efl_scr\\aarea_6\\aarea_6_03\\a603_spotlight05",
+  "map": "07",
+  "map_name": "NEOS",
+  "path": "effect\\efl_SCR\\aArea_6\\aArea_6_03\\a603_spotlight05",
+  "name": "a603_spotlight05",
+  "files": 1,
+  "kb": 22,
+  "placed": 0
+ },
+ {
+  "key": "07:effect\\efl_scr\\aarea_6\\aarea_6_03\\a603_stone",
+  "map": "07",
+  "map_name": "NEOS",
+  "path": "effect\\efl_SCR\\aArea_6\\aArea_6_03\\a603_stone",
+  "name": "a603_stone",
+  "files": 1,
+  "kb": 1,
+  "placed": 0
+ },
+ {
+  "key": "07:effect\\efl_scr\\aarea_6\\aarea_6_03\\a603_tenergy",
+  "map": "07",
+  "map_name": "NEOS",
+  "path": "effect\\efl_SCR\\aArea_6\\aArea_6_03\\a603_Tenergy",
+  "name": "a603_Tenergy",
+  "files": 1,
+  "kb": 34,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_01",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_01",
+  "name": "a413_01",
+  "files": 1,
+  "kb": 18,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_02",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_02",
+  "name": "a413_02",
+  "files": 1,
+  "kb": 7,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_05",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_05",
+  "name": "a413_05",
+  "files": 1,
+  "kb": 47,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_06",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_06",
+  "name": "a413_06",
+  "files": 1,
+  "kb": 37,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_07",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_07",
+  "name": "a413_07",
+  "files": 1,
+  "kb": 51,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_08",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_08",
+  "name": "a413_08",
+  "files": 1,
+  "kb": 73,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_09",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_09",
+  "name": "a413_09",
+  "files": 1,
+  "kb": 51,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_10",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_10",
+  "name": "a413_10",
+  "files": 1,
+  "kb": 28,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_11",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_11",
+  "name": "a413_11",
+  "files": 1,
+  "kb": 29,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_12",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_12",
+  "name": "a413_12",
+  "files": 1,
+  "kb": 27,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_13",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_13",
+  "name": "a413_13",
+  "files": 5,
+  "kb": 69,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_14",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_14",
+  "name": "a413_14",
+  "files": 1,
+  "kb": 6,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_15",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_15",
+  "name": "a413_15",
+  "files": 1,
+  "kb": 2,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_16",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_16",
+  "name": "a413_16",
+  "files": 1,
+  "kb": 3,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_17",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_17",
+  "name": "a413_17",
+  "files": 1,
+  "kb": 5,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_18",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_18",
+  "name": "a413_18",
+  "files": 2,
+  "kb": 3,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_19",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_19",
+  "name": "a413_19",
+  "files": 1,
+  "kb": 2,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_20",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_20",
+  "name": "a413_20",
+  "files": 1,
+  "kb": 27,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_21",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_21",
+  "name": "a413_21",
+  "files": 1,
+  "kb": 27,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_22",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_22",
+  "name": "a413_22",
+  "files": 1,
+  "kb": 27,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_23",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_23",
+  "name": "a413_23",
+  "files": 1,
+  "kb": 27,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_24",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_24",
+  "name": "a413_24",
+  "files": 1,
+  "kb": 2,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\aarea_4\\aarea_4_13\\a413_26",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_13\\a413_26",
+  "name": "a413_26",
+  "files": 6,
+  "kb": 7,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\online\\online_08\\on08_20",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\online\\online_08\\on08_20",
+  "name": "on08_20",
+  "files": 1,
+  "kb": 72,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\online\\online_08\\on08_21",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\online\\online_08\\on08_21",
+  "name": "on08_21",
+  "files": 1,
+  "kb": 4,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\online\\online_08\\on08_22",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\online\\online_08\\on08_22",
+  "name": "on08_22",
+  "files": 1,
+  "kb": 6,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\online\\online_08\\on08_23",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\online\\online_08\\on08_23",
+  "name": "on08_23",
+  "files": 5,
+  "kb": 64,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\online\\online_08\\on08_24",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\online\\online_08\\on08_24",
+  "name": "on08_24",
+  "files": 1,
+  "kb": 11,
+  "placed": 0
+ },
+ {
+  "key": "08:effect\\efl_scr\\online\\online_08\\on08_25",
+  "map": "08",
+  "map_name": "Helix",
+  "path": "effect\\efl_SCR\\online\\online_08\\on08_25",
+  "name": "on08_25",
+  "files": 1,
+  "kb": 9,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\online\\online_09\\a211_onlinelight",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\online\\online_09\\a211_onlinelight",
+  "name": "a211_onlinelight",
+  "files": 1,
+  "kb": 38,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\aarea_2\\aarea_2_11\\s211_beruto_00",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\aArea_2\\aArea_2_11\\s211_beruto_00",
+  "name": "s211_beruto_00",
+  "files": 1,
+  "kb": 21,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\aarea_2\\aarea_2_11\\s211_beruto_01",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\aArea_2\\aArea_2_11\\s211_beruto_01",
+  "name": "s211_beruto_01",
+  "files": 1,
+  "kb": 18,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\aarea_2\\aarea_2_11\\s211_light00",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\aArea_2\\aArea_2_11\\s211_light00",
+  "name": "s211_light00",
+  "files": 1,
+  "kb": 26,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\aarea_2\\aarea_2_11\\s211_light01",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\aArea_2\\aArea_2_11\\s211_light01",
+  "name": "s211_light01",
+  "files": 1,
+  "kb": 41,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\aarea_2\\aarea_2_11\\s211_light02",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\aArea_2\\aArea_2_11\\s211_light02",
+  "name": "s211_light02",
+  "files": 1,
+  "kb": 48,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\aarea_2\\aarea_2_11\\s211_light03",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\aArea_2\\aArea_2_11\\s211_light03",
+  "name": "s211_light03",
+  "files": 1,
+  "kb": 16,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\aarea_2\\aarea_2_11\\s211_patolump",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\aArea_2\\aArea_2_11\\s211_patolump",
+  "name": "s211_patolump",
+  "files": 1,
+  "kb": 10,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\aarea_2\\aarea_2_11\\s211_patolump02",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\aArea_2\\aArea_2_11\\s211_patolump02",
+  "name": "s211_patolump02",
+  "files": 1,
+  "kb": 22,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\aarea_2\\aarea_2_11\\s211_senro",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\aArea_2\\aArea_2_11\\s211_senro",
+  "name": "s211_senro",
+  "files": 1,
+  "kb": 11,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\aarea_2\\aarea_2_11\\s211_smoke_00",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\aArea_2\\aArea_2_11\\s211_smoke_00",
+  "name": "s211_smoke_00",
+  "files": 1,
+  "kb": 7,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\aarea_2\\aarea_2_11\\s211_smoke_01",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\aArea_2\\aArea_2_11\\s211_smoke_01",
+  "name": "s211_smoke_01",
+  "files": 1,
+  "kb": 28,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\aarea_2\\aarea_2_11\\s211_smoke_02",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\aArea_2\\aArea_2_11\\s211_smoke_02",
+  "name": "s211_smoke_02",
+  "files": 1,
+  "kb": 25,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\aarea_2\\aarea_2_11\\s211_smoke_03",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\aArea_2\\aArea_2_11\\s211_smoke_03",
+  "name": "s211_smoke_03",
+  "files": 1,
+  "kb": 17,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\aarea_2\\aarea_2_11\\s211_smoke_04",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\aArea_2\\aArea_2_11\\s211_smoke_04",
+  "name": "s211_smoke_04",
+  "files": 1,
+  "kb": 9,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\aarea_2\\aarea_2_11\\s211_smoke_06",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\aArea_2\\aArea_2_11\\s211_smoke_06",
+  "name": "s211_smoke_06",
+  "files": 1,
+  "kb": 20,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\aarea_2\\aarea_2_11\\s211_smoke_07",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\aArea_2\\aArea_2_11\\s211_smoke_07",
+  "name": "s211_smoke_07",
+  "files": 1,
+  "kb": 28,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\aarea_2\\aarea_2_11\\s211_smoke_08",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\aArea_2\\aArea_2_11\\s211_smoke_08",
+  "name": "s211_smoke_08",
+  "files": 1,
+  "kb": 6,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\aarea_2\\aarea_2_11\\s211_tenmetu_lump",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\aArea_2\\aArea_2_11\\s211_tenmetu_lump",
+  "name": "s211_tenmetu_lump",
+  "files": 1,
+  "kb": 49,
+  "placed": 0
+ },
+ {
+  "key": "09:effect\\efl_scr\\aarea_2\\aarea_2_11\\s211_tenmetu_lump02",
+  "map": "09",
+  "map_name": "Friction",
+  "path": "effect\\efl_SCR\\aArea_2\\aArea_2_11\\s211_tenmetu_lump02",
+  "name": "s211_tenmetu_lump02",
+  "files": 1,
+  "kb": 41,
+  "placed": 0
+ },
+ {
+  "key": "10:effect\\efl_scr\\aarea_4\\aarea_4_10\\area410_snow",
+  "map": "10",
+  "map_name": "Pirate Fortress",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\area410_snow",
+  "name": "area410_snow",
+  "files": 1,
+  "kb": 9,
+  "placed": 0
+ },
+ {
+  "key": "10:effect\\efl_scr\\online\\online_10\\online10_lensflare",
+  "map": "10",
+  "map_name": "Pirate Fortress",
+  "path": "effect\\efl_SCR\\online\\online_10\\online10_Lensflare",
+  "name": "online10_Lensflare",
+  "files": 1,
+  "kb": 2,
+  "placed": 0
+ },
+ {
+  "key": "10:effect\\efl_scr\\online\\online_10\\online10_moya1",
+  "map": "10",
+  "map_name": "Pirate Fortress",
+  "path": "effect\\efl_SCR\\online\\online_10\\online10_moya1",
+  "name": "online10_moya1",
+  "files": 1,
+  "kb": 1,
+  "placed": 0
+ },
+ {
+  "key": "11:effect\\efl_scr\\online\\online_11\\a11_sasikomi00",
+  "map": "11",
+  "map_name": "Back to the Island",
+  "path": "effect\\efl_SCR\\online\\online_11\\a11_sasikomi00",
+  "name": "a11_sasikomi00",
+  "files": 1,
+  "kb": 5,
+  "placed": 0
+ },
+ {
+  "key": "11:effect\\efl_scr\\online\\online_11\\a11_sasikomi01",
+  "map": "11",
+  "map_name": "Back to the Island",
+  "path": "effect\\efl_SCR\\online\\online_11\\a11_sasikomi01",
+  "name": "a11_sasikomi01",
+  "files": 1,
+  "kb": 11,
+  "placed": 0
+ },
+ {
+  "key": "11:effect\\efl_scr\\online\\online_11\\on11_cloud00",
+  "map": "11",
+  "map_name": "Back to the Island",
+  "path": "effect\\efl_SCR\\online\\online_11\\on11_cloud00",
+  "name": "on11_cloud00",
+  "files": 1,
+  "kb": 1,
+  "placed": 0
+ },
+ {
+  "key": "11:effect\\efl_scr\\online\\online_11\\on11_myst",
+  "map": "11",
+  "map_name": "Back to the Island",
+  "path": "effect\\efl_SCR\\online\\online_11\\on11_myst",
+  "name": "on11_myst",
+  "files": 1,
+  "kb": 7,
+  "placed": 0
+ },
+ {
+  "key": "11:effect\\efl_scr\\online\\online_11\\on11_myst_f00",
+  "map": "11",
+  "map_name": "Back to the Island",
+  "path": "effect\\efl_SCR\\online\\online_11\\on11_myst_f00",
+  "name": "on11_myst_f00",
+  "files": 1,
+  "kb": 12,
+  "placed": 0
+ },
+ {
+  "key": "11:effect\\efl_scr\\online\\online_11\\on11_smoke00",
+  "map": "11",
+  "map_name": "Back to the Island",
+  "path": "effect\\efl_SCR\\online\\online_11\\on11_smoke00",
+  "name": "on11_smoke00",
+  "files": 5,
+  "kb": 22,
+  "placed": 0
+ },
+ {
+  "key": "11:effect\\efl_scr\\online\\online_11\\on11_sun",
+  "map": "11",
+  "map_name": "Back to the Island",
+  "path": "effect\\efl_SCR\\online\\online_11\\on11_sun",
+  "name": "on11_sun",
+  "files": 1,
+  "kb": 3,
+  "placed": 0
+ },
+ {
+  "key": "11:effect\\efl_scr\\online\\online_11\\on11_underwater",
+  "map": "11",
+  "map_name": "Back to the Island",
+  "path": "effect\\efl_SCR\\online\\online_11\\on11_UnderWater",
+  "name": "on11_UnderWater",
+  "files": 2,
+  "kb": 8,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\moya_on12",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\moya_on12",
+  "name": "moya_on12",
+  "files": 1,
+  "kb": 6,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_blur00",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_Blur00",
+  "name": "on12_Blur00",
+  "files": 1,
+  "kb": 2,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_cloud00",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_cloud00",
+  "name": "on12_cloud00",
+  "files": 1,
+  "kb": 1,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_cm_kami",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_cm_kami",
+  "name": "on12_cm_kami",
+  "files": 2,
+  "kb": 5,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_flash00",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_flash00",
+  "name": "on12_flash00",
+  "files": 3,
+  "kb": 38,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_grow00",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_grow00",
+  "name": "on12_grow00",
+  "files": 1,
+  "kb": 30,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_grow01",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_grow01",
+  "name": "on12_grow01",
+  "files": 1,
+  "kb": 31,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_grow02",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_grow02",
+  "name": "on12_grow02",
+  "files": 1,
+  "kb": 42,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_grow03",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_grow03",
+  "name": "on12_grow03",
+  "files": 1,
+  "kb": 29,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_grow04",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_grow04",
+  "name": "on12_grow04",
+  "files": 1,
+  "kb": 18,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_hanabi00",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_hanabi00",
+  "name": "on12_hanabi00",
+  "files": 5,
+  "kb": 863,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_hanabi01",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_hanabi01",
+  "name": "on12_hanabi01",
+  "files": 1,
+  "kb": 10,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_hanabi03",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_hanabi03",
+  "name": "on12_hanabi03",
+  "files": 5,
+  "kb": 863,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_hibana00",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_hibana00",
+  "name": "on12_hibana00",
+  "files": 3,
+  "kb": 182,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_hibana01",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_hibana01",
+  "name": "on12_hibana01",
+  "files": 1,
+  "kb": 8,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_kabe00",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_kabe00",
+  "name": "on12_kabe00",
+  "files": 3,
+  "kb": 25,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_kabe01",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_kabe01",
+  "name": "on12_kabe01",
+  "files": 3,
+  "kb": 17,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_light00",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_light00",
+  "name": "on12_light00",
+  "files": 1,
+  "kb": 1,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_noise",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_noise",
+  "name": "on12_noise",
+  "files": 2,
+  "kb": 12,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_ster",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_ster",
+  "name": "on12_ster",
+  "files": 3,
+  "kb": 689,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_syaft00",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_syaft00",
+  "name": "on12_syaft00",
+  "files": 1,
+  "kb": 50,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_syaft01",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_syaft01",
+  "name": "on12_syaft01",
+  "files": 1,
+  "kb": 18,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_syaft02",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_syaft02",
+  "name": "on12_syaft02",
+  "files": 1,
+  "kb": 24,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_ten00",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_ten00",
+  "name": "on12_ten00",
+  "files": 3,
+  "kb": 124,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_ten01",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_ten01",
+  "name": "on12_ten01",
+  "files": 3,
+  "kb": 139,
+  "placed": 0
+ },
+ {
+  "key": "12:effect\\efl_scr\\online\\online_12\\on12_zimen00",
+  "map": "12",
+  "map_name": "Cube",
+  "path": "effect\\efl_SCR\\online\\online_12\\on12_zimen00",
+  "name": "on12_zimen00",
+  "files": 3,
+  "kb": 705,
+  "placed": 0
+ },
+ {
+  "key": "15:effect\\efl_scr\\aarea_4\\aarea_4_10\\area410_snow",
+  "map": "15",
+  "map_name": "Frozen Wasteland",
+  "path": "effect\\efl_SCR\\aArea_4\\aArea_4_10\\area410_snow",
+  "name": "area410_snow",
+  "files": 1,
+  "kb": 9,
+  "placed": 0
+ },
+ {
+  "key": "15:effect\\efl_scr\\online\\online_10\\online10_lensflare",
+  "map": "15",
+  "map_name": "Frozen Wasteland",
+  "path": "effect\\efl_SCR\\online\\online_10\\online10_Lensflare",
+  "name": "online10_Lensflare",
+  "files": 1,
+  "kb": 2,
+  "placed": 0
+ },
+ {
+  "key": "15:effect\\efl_scr\\online\\online_10\\online10_moya1",
+  "map": "15",
+  "map_name": "Frozen Wasteland",
+  "path": "effect\\efl_SCR\\online\\online_10\\online10_moya1",
+  "name": "online10_moya1",
+  "files": 1,
+  "kb": 1,
+  "placed": 0
+ }
+]
